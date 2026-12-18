@@ -18,6 +18,7 @@ import heroBkpm from "@/public/assets/portfolio/bkpm/Hero_BKPM.png";
 import heroCarisayur from "@/public/assets/portfolio/carisayur/Hero_CariSayur.png";
 import heroDjki from "@/public/assets/portfolio/djki/Hero_DJKI.png";
 import heroTechinasia from "@/public/assets/portfolio/techinasia/Hero_TechInAsia.png";
+import heroMaxstream from "@/public/assets/portfolio/maxstream/Hero-maxstream.png";
 
 // Project overview images
 import overviewTelkomsel1 from "@/public/assets/portfolio/telkomsel/Project_Telkom_1.png";
@@ -43,6 +44,7 @@ import overviewDjki from "@/public/assets/portfolio/djki/Project_DJKI.jpg";
 import overviewTechinasia1 from "@/public/assets/portfolio/techinasia/Project_TechInAsia_1.jpg";
 import overviewTechinasia2 from "@/public/assets/portfolio/techinasia/Project_TechInAsia_2.png";
 import overviewTechinasia3 from "@/public/assets/portfolio/techinasia/Project_TechInAsia_3.jpg";
+import overviewMaxstream from "@/public/assets/portfolio/maxstream/Project_maxstream.png";
 
 
 export const portfolioData: ProjectDetail[] = [
@@ -488,6 +490,37 @@ export const portfolioData: ProjectDetail[] = [
     solution: 'We build an integrated digital ecosystem that includes a customer booking platform as well as a cloud-based operational management dashboard for scheduling and service automation.',
     projectOverview: [
       overviewAckita.src
+    ]
+  },
+  {
+    id: '15',
+    preview: false,
+    slug: 'maxstream-video-streaming-service-revamp',
+    title: 'MAXstream Video Streaming Service Revamp',
+    thumbnail: defaultThumbnail.src,
+    heroImage: heroMaxstream.src,
+    clientName: 'PT Telekomunikasi Selular',
+    service: 'Streaming Platform',
+    services: [
+      'UI Design',
+      'UX Research',
+      'Mobile Apps',
+      'Streaming'
+    ],
+    devices: [
+      { name: 'Mobile' }
+    ],
+    status: 'Completed',
+    technologies: ['7'],
+    about: [
+      'MAXstream serves as Telkomsel\'s flagship video streaming platform, bringing together thousands of movies, original series, live TV channels, and partner streaming services in one digital hub. Recognizing the rapid evolution of viewer habits and fierce competition in the OTT landscape, our team was entrusted with conducting in-depth UX research and executing a comprehensive UI revamp. The primary objective was to elevate the overall viewing experience, boost content discovery, and transform MAXstream into a more engaging daily entertainment destination.',
+      'This revamp was a holistic initiative that examined every touchpoint of the viewer journey, from onboarding and browsing catalogs to managing subscriptions and enjoying seamless playback. Every screen and interaction was carefully re-evaluated and redesigned. Our approach was grounded in a deep understanding of viewer behavior, content preferences, and friction points, ensuring the new interface was not just visually cinematic, but also effortless and intuitive to navigate.',
+      'Through iterative design sprints, usability testing, and research-driven insights, we crafted a refreshed streaming interface that feels modern, immersive, and user-first. The result is a cohesive mobile streaming experience that makes finding and watching favorite shows faster and more enjoyable. This transformation has helped drive stronger user engagement, longer viewing sessions, and a more competitive digital presence for the MAXstream brand.'
+    ],
+    challenge: 'As MAXstream\'s content library expanded with original titles, live channels, and third-party streaming partners, the existing interface struggled with cluttered navigation and fragmented content discovery, making it harder for viewers to find what to watch quickly. The challenge was to simplify the browsing and subscription experience while accommodating a massive, diverse catalog without overwhelming the user.',
+    solution: 'We implemented a research-led, user-centric revamp starting with thorough UX research, user journey mapping, and usability testing. The redesigned mobile app features a sleek, cinema-inspired UI, streamlined content categorization, intuitive navigation patterns, and smarter personalized recommendations, creating a frictionless path from discovery to playback and significantly improving viewer satisfaction.',
+    projectOverview: [
+      overviewMaxstream.src
     ]
   }
 ];
