@@ -17,6 +17,7 @@ import ultravoucher from "@/public/assets/client/ultravoucher.png";
 import bkpm from "@/public/assets/client/bkpm.png";
 import djki from "@/public/assets/client/djki.jpg";
 import techinasia from "@/public/assets/client/techinasia.png";
+import maxstream from "@/public/assets/client/maxstream.png";
 
 export const clientData: Client[] = [
   {
@@ -103,5 +104,10 @@ export const clientData: Client[] = [
     id: 17,
     name: "Client Seventeen",
     logo: montree.src,
+  },
+  {
+    id: 18,
+    name: "Client Eighteen",
+    logo: maxstream.src,
   }
 ];
