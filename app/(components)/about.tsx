@@ -54,7 +54,7 @@ const AboutSection = () => {
                 asChild
                 className="bg-transparent border-2 border-muted text-muted hover:bg-[#F3E5F5] rounded-full px-8 py-6 text-lg font-bold shadow-sm transition-all box-border"
               >
-                <Link href="assets/DXTR_Compro.pdf" target="_blank" download>
+                <Link href="assets/261224_DXTR_Compro.pdf" target="_blank" download>
                   Download Profile
                 </Link>
               </Button>

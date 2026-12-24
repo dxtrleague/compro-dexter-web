@@ -19,95 +19,149 @@ import djki from "@/public/assets/client/djki.jpg";
 import techinasia from "@/public/assets/client/techinasia.png";
 import maxstream from "@/public/assets/client/maxstream.png";
 
+// Client logos yang diHIDDEN dulu
+// import danone from "@/public/assets/client/danone.png";
+// import swissbelhotel from "@/public/assets/client/swiss-belhotel.png";
+// import bpip from "@/public/assets/client/bpip.jpg";
+// import sarihusada from "@/public/assets/client/sarihusada.jpg";
+// import sugizindo from "@/public/assets/client/sugizindo.jpg";
+// import nutricia from "@/public/assets/client/nutricia.jpg";
+// import anytimefitness from "@/public/assets/client/anytimefitness.jpg";
+// import massivemusic from "@/public/assets/client/massivemusic.jpg";
+
 export const clientData: Client[] = [
   {
     id: 1,
-    name: "Client One",
-    logo: telkom.src,
+    name: "MAXstream",
+    logo: maxstream.src,
   },
   {
     id: 2,
-    name: "Client Two",
-    logo: alfa.src,
+    name: "Telkomsel",
+    logo: telkom.src,
   },
   {
     id: 3,
-    name: "Client Three",
-    logo: djki.src,
-  },
-  {
-    id: 4,
-    name: "Client Four",
-    logo: bkpm.src,
-  },
-  {
-    id: 5,
-    name: "Client Five",
+    name: "OCBC",
     logo: ocbc.src,
   },
   {
+    id: 4,
+    name: "Alfamart",
+    logo: alfa.src,
+  },
+  /*
+  {
+    id: 5,
+    name: "Danone",
+    logo: danone.src,
+  },
+  */
+  {
     id: 6,
-    name: "Client Six",
-    logo: smf.src,
+    name: "DJKI",
+    logo: djki.src,
   },
   {
     id: 7,
-    name: "Client Seven",
-    logo: ultravoucher.src,
+    name: "SMF",
+    logo: smf.src,
   },
   {
     id: 8,
-    name: "Client Eight",
-    logo: elevenia.src,
-  },
-  {
-    id: 9,
-    name: "Client Nine",
-    logo: techinasia.src,
-  },
-  {
-    id: 10,
-    name: "Client Ten",
-    logo: bz.src,
-  },
-  {
-    id: 11,
-    name: "Client Eleven",
+    name: "BakauMU",
     logo: bakau.src,
   },
   {
+    id: 9,
+    name: "BZWedding",
+    logo: bz.src,
+  },
+  {
+    id: 10,
+    name: "Pondok Rasamala",
+    logo: rasamala.src,
+  },
+  {
+    id: 11,
+    name: "Ultra Voucher",
+    logo: ultravoucher.src,
+  },
+  {
     id: 12,
-    name: "Client Twelve",
+    name: "CariSayur",
     logo: sayur.src,
   },
   {
     id: 13,
-    name: "Client Thirteen",
-    logo: rasamala.src,
-  },
-  {
-    id: 14,
-    name: "Client Fourteen",
-    logo: ac.src,
-  },
-  {
-    id: 15,
-    name: "Client Fifteen",
+    name: "PosKota",
     logo: poskota.src,
   },
   {
+    id: 14,
+    name: "BKPM",
+    logo: bkpm.src,
+  },
+  {
+    id: 15,
+    name: "Tech in Asia",
+    logo: techinasia.src,
+  },
+  {
     id: 16,
-    name: "Client Sixteen",
-    logo: paskomnas.src,
+    name: "ACKita",
+    logo: ac.src,
   },
   {
     id: 17,
-    name: "Client Seventeen",
-    logo: montree.src,
+    name: "Elevenia",
+    logo: elevenia.src,
   },
   {
     id: 18,
-    name: "Client Eighteen",
-    logo: maxstream.src,
-  }
+    name: "Montree",
+    logo: montree.src,
+  },
+  {
+    id: 19,
+    name: "Paskomnas",
+    logo: paskomnas.src,
+  },
+  /*
+  {
+    id: 20,
+    name: "Swiss-Belhotel",
+    logo: swissbelhotel.src,
+  },
+  {
+    id: 21,
+    name: "BPIP",
+    logo: bpip.src,
+  },
+  {
+    id: 22,
+    name: "Sarihusada",
+    logo: sarihusada.src,
+  },
+  {
+    id: 23,
+    name: "Sugizindo",
+    logo: sugizindo.src,
+  },
+  {
+    id: 24,
+    name: "Nutricia",
+    logo: nutricia.src,
+  },
+  {
+    id: 25,
+    name: "Anytime Fitness",
+    logo: anytimefitness.src,
+  },
+  {
+    id: 26,
+    name: "Massive Music",
+    logo: massivemusic.src,
+  },
+  */
 ];
